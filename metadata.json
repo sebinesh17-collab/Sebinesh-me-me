@@ -1,0 +1,6 @@
+{
+  "name": "Neural AI Studio",
+  "description": "Native Android neural network builder, Transformer engineering studio, multimodal dataset engine, multi-agent orchestration, and mobile model export platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
